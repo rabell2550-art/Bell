@@ -1,0 +1,38 @@
+import datetime
+import random
+
+# คำทำนายประจำวัน
+fortunes = [
+    "วันนี้เหมาะกับการเริ่มต้นสิ่งใหม่ ๆ",
+    "ระวังเรื่องการใช้เงิน อาจมีรายจ่ายไม่คาดคิด",
+    "การงานราบรื่น มีโอกาสได้รับคำชม",
+    "ความรักสดใส คนโสดอาจมีคนเข้ามาทำความรู้จัก",
+    "สุขภาพควรพักผ่อนมากขึ้น",
+    "วันนี้อาจมีเรื่องทำให้หงุดหงิด แต่จะผ่านไปได้",
+    "โชคลาภเล็ก ๆ น้อย ๆ อาจเข้ามา"
+]
+
+# สีเสื้อประจำวันตามโหราศาสตร์ไทย (โดยทั่วไป)
+shirt_colors = {
+    "Monday":    "สีเหลืองหรือสีขาว",
+    "Tuesday":   "สีชมพู",
+    "Wednesday": "สีเขียว",
+    "Thursday":  "สีส้ม",
+    "Friday":    "สีฟ้าหรือสีน้ำเงิน",
+    "Saturday":  "สีม่วง",
+    "Sunday":    "สีแดง"
+}
+
+# หาวันปัจจุบัน
+today = datetime.datetime.now()
+day_name = today.strftime("%A")  # Monday, Tuesday, ...
+
+# สุ่มคำทำนาย
+fortune_today = random.choice(fortunes)
+
+# แนะนำสีเสื้อ
+shirt_color_today = shirt_colors[day_name]
+
+print("วันนี้วัน", day_name)
+print("คำทำนาย:", fortune_today)
+print("สีเสื้อมงคล:", shirt_color_today)
